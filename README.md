@@ -1,6 +1,6 @@
 # Kerlapse_Beta
 
-Hier ist die aktualisierte README.md inklusive Lizenz- und Copyright-Abschnitt (Copyright (c) 2026 KernelKatio) für dein Repository Kerlapse_Beta:
+inklusive Lizenz- und Copyright-Abschnitt (Copyright (c) 2026 KernelKatio) für dein Repository Kerlapse_Beta:
 # KERLAPSE 14.22 — WebKit Diagnostic Console & C2 Server
 
 Browser-Userland-Diagnosekonsole (`Kerlapse_beta3_2.html`) und lokaler C2-/Proxy-Server (`c2.py`) zur Zustandsbeobachtung, Laufzeit- und API-Diagnose, M5-2w-Read-Back-Prüfung, CVE-Verwaltung und Testprotokollierung im Umfeld von PlayStation 5 Firmware 14.22[span_2](start_span)[span_2](end_span).
