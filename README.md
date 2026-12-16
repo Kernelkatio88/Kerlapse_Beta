@@ -79,5 +79,5 @@ Lizenz & Copyright
 Copyright (c) 2026 KernelKatio. Alle Rechte vorbehalten.
 Dieses Repository wird zu Forschungs-, Analyse- und Dokumentationszwecken bereitgestellt. Die Weitergabe, Änderung und Verwendung der enthaltenen Skripte und Diagnosewerkzeuge erfolgt ohne Gewährleistung jeglicher Art.
 
-Falls du stattdessen eine bestimmte Open-Source-Lizenz (wie MIT oder Apache-2.0) im Lizenzblock verwenden möchtest, sag einfach kurz Bescheid.
+
 
